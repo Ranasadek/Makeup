@@ -1,0 +1,75 @@
+*{font-family: 'poppins',sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    }
+    header{
+        background-color: rgba(222, 231, 240, 0.705);
+        width: 100%;
+        position: fixed;
+        z-index: 999;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 200px;
+    }
+    .logo{
+        text-decoration: none;
+        color: rgb(156, 142, 113);
+        text-transform: uppercase;
+        font-weight: 600;
+        font-size: 1.6em;
+    }
+    .navigation a{
+        text-decoration: none;
+        color: rgb(100, 79, 38);
+        font-weight: 400;
+        font-size: 1.1em;
+        padding-left: 30px;
+    }
+    .navigation a:hover{color:chocolate}
+    
+    section {
+        padding: 170px 200px;
+        background-color: azure;
+    }
+
+    .address{
+        display: flex;
+        justify-content: center;
+        color: #4e2b07;
+        font-size: 2.2em;
+        font-weight: 700;
+        margin-bottom: 50px;
+        margin-left: -68px;
+    }
+
+    .container4{
+        display: flex;
+        justify-content: center;
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+.photo{
+    margin:25px;
+    }
+    .write{
+        /* خاص بالكلام |eng */
+        display: flex;
+        justify-content: center;
+        padding-top: 220px;
+        font-weight: 800;
+        color: #9e5a15;
+    
+    /* خاص بالصور */
+        background-position: center;
+        background-size:cover;
+        width: 200px;
+        height: 200px;
+        border-radius: 50%;
+    }
+    h2{
+        margin-left: 68px;
+    }

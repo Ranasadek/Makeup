@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="website icon" type="png" href="../Mainpage/Books/feature-img-1.jpg">
+    <link  rel="stylesheet"href="Buy.css">
+   <title>Add Your Credit Card</title>
+</head>
+<body>
+  <!-- <img src="buy3.jpeg" class="imgg"> -->
+    <section class="credit">
+        
+	<form action="/process-card" method="post" style="padding-left: 20px;" >
+    <h1 class="add"  >Add Your Credit Card</h1>
+        <label for="card-number">Card Number:</label><br>
+        <input type="text" id="card-number"style="margin-bottom: 15px;" name="card-number" required ><br>
+      
+        <label for="cardholder-name">Cardholder Name:</label><br>
+        <input type="text" id="cardholder-name"style="margin-bottom: 15px;"  name="cardholder-name" required><br>
+      
+        <label for="expiration-date">Expiration Date:</label><br>
+        <input type="text" id="expiration-date"style="margin-bottom: 15px;" name="expiration-date" placeholder="MM/YY" required><br>
+      
+        <label for="cvv">CVV:</label><br>
+        <input type="password" id="cvv"style="margin-bottom: 15px;" name="cvv" minlength="3" maxlength="4" required><br>
+      
+        <label for="billing-address">Billing Address:</label><br>
+        <input type="text" id="billing-address"style="margin-bottom: 15px;" name="billing-address" required><br>
+      
+        <label for="billing-city">Billing City:</label><br>
+        <input type="text" id="billing-city"style="margin-bottom: 15px;" name="billing-city" required><br>
+      
+        <label for="billing-zipcode">Billing Zip Code:</label><br>
+        <input type="text" id="billing-zipcode"style="margin-bottom: 15px;" name="billing-zipcode" required><br>
+      
+        <input type="submit" value="Add Card">
+      </form>
+    </section>
+</body>
+</html>

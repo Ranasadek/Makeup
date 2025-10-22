@@ -1,0 +1,39 @@
+.credit{
+    width: 100%;
+        min-height: 97vh;
+        display: flex;
+        align-items: center;
+        background: url(cover.jpg);
+        background-size:cover;
+        background-position: center;
+}
+
+    form{
+        margin-left: 453px;
+        width: 590px;
+        height:550px;
+        color:#9e5a15;
+        background-color: rgba(158, 114, 49, 0.287);
+        font-family: sans-serif;
+        border-bottom-right-radius: 20px;
+        border-top-left-radius: 20px;
+        border:  solid #4e2b07;
+    }
+
+    input[type="submit"]{
+        padding: 9px;
+        width: 80%;
+        border: 1px solid;
+        background-color: rgba(158, 114, 49, 0.526);
+        border-radius: 25px;
+        margin-top: 35px;
+        margin-left: 30px;
+    }
+    .imgg{
+        width: 350px;
+        height: 350px;
+        border-radius: 60%;
+        margin-left: 1156px;
+        position: absolute;
+        margin-top: 170px;
+    }

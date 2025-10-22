@@ -1,0 +1,117 @@
+*{font-family: 'poppins',sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    }
+    header{
+        background-color: rgba(222, 231, 240, 0.705);
+        width: 100%;
+        position: fixed;
+        z-index: 999;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 200px;
+    }
+    .logo{
+        text-decoration: none;
+        color: rgb(156, 142, 113);
+        text-transform: uppercase;
+        font-weight: 600;
+        font-size: 1.6em;
+    }
+    .navigation a{
+        text-decoration: none;
+        color: rgb(100, 79, 38);
+        font-weight: 400;
+        font-size: 1.1em;
+        padding-left: 30px;
+    }
+    .navigation a:hover{color:chocolate}
+    
+    section {
+        padding: 100px 200px;
+        background-color: azure;
+    }
+     /* خاص بصفحتي log in و sign  */
+     .bigcontanier2{
+        width: 100%;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        background: url(feature-img-1.jpg);
+        background-size:cover;
+        background-position: center;
+        
+     }
+     .bigcontanier2-1{
+        width: 100%;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        background: url(feature-img-1.jpg);
+        background-size:cover;
+        background-position: center;
+        
+     }
+    
+      /* خاصه بكلمه ال log وsign */
+     .loginn{
+        padding-bottom: 39px;
+        padding-left: 63px;
+     }
+     #login-buy{
+        width: 302px;
+        height: 462pxpx;
+        color:#9e5a15;
+        background-color: rgba(158, 114, 49, 0.287);
+        font-family: sans-serif;
+        border-radius: 10px;
+        margin-left: 444px;
+     }
+     /* خاص بال framللفورم  */
+    /* form{
+        width: 302px;
+        height: 227px;
+        color:#9e5a15;
+        background-color: rgba(158, 114, 49, 0.287);
+        font-family: sans-serif;
+        border-radius: 10px;
+    } */
+    .form{
+        width: 302px;
+        height: 227px;
+        color:#9e5a15;
+        background-color: rgba(158, 114, 49, 0.287);
+        font-family: sans-serif;
+        border-radius: 10px;
+        margin-left: 427px;
+    }
+    #login{
+        width: 302px;
+        height: 227px;
+        color:#9e5a15;
+        background-color: rgba(158, 114, 49, 0.287);
+        font-family: sans-serif;
+        border-radius: 10px;
+        margin-left: 428px;
+}
+    
+    /* خاص بالازرار بتاعت log و sign up */
+    input[type="submit"]{
+        padding: 9px;
+        width: 80%;
+        border: 1px solid;
+        background-color: rgba(158, 114, 49, 0.526);
+        border-radius: 25px;
+        margin-top: 14px;
+        margin-left: 30px;
+    }
+    /* خاص بالمسافات بين الخانات للادخال */
+      .form label{
+        display: flex;
+        margin-top: 20px;
+        font-size: 18px;
+        padding-left: 5px;
+     }

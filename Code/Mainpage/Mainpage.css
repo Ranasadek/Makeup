@@ -1,0 +1,283 @@
+*{font-family: 'poppins',sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    }
+    header{
+        background-color: rgba(222, 231, 240, 0.705);
+        width: 100%;
+        position: fixed;
+        z-index: 999;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 200px;
+    }
+    .logo{
+        text-decoration: none;
+        color: rgb(156, 142, 113);
+        text-transform: uppercase;
+        font-weight: 600;
+        font-size: 1.6em;
+    }
+    .navigation a{
+        text-decoration: none;
+        color: rgb(100, 79, 38);
+        font-weight: 400;
+        font-size: 1.1em;
+        padding-left: 30px;
+    }
+    .navigation a:hover{color:chocolate}
+    
+    section {
+        padding: 100px 200px;
+        background-color: azure;
+    }
+    
+    .bigcontanier{
+        width: 100%;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        background-color:#e1dcc5;
+        background-size:cover;
+        background-position: center;
+    }
+     .contanier{
+        max-width: 1060px;
+        width: 100%;
+        background-color: #f1f1ec;
+        border-radius: 5px;
+        border:  solid #4e2b07;
+        padding-bottom:  10px;
+        padding-top: 12px;
+        padding-left: 12px;
+        position: relative;
+        
+     }
+     .bottum{
+        display: inline-block;
+        color: #000000;
+        background-color:#8d5e2f47;
+        text-align: center;
+        text-decoration: none;
+        border: 1px solid transparent;
+        padding: 5px 3px;
+        border-radius: .25rem;
+        /* display: inline; */
+        width: 50px; 
+        height: 30px;
+        font-size: 13px; 
+        margin-left: 30%;
+    
+    }
+    .bottum:hover{color:chocolate}
+    .card{
+        width: 8rem; 
+        background-color:#e5dab0; 
+        border-radius: 9px;
+         margin-left: 26px;
+    }
+    
+    .card-img{
+        border-radius: 9px; 
+        padding-left: 5px; 
+        padding-top: 5px;
+        width: 116px;
+        height: 109px;
+    }
+    .button1{
+        top: 12.75%;
+        height: 20px;
+        width: 20px;
+        cursor: pointer;
+        position: absolute;
+        text-align: center;
+        line-height: 20px;
+        background-color: #d2761a82;
+        border-radius: 50% ;
+        transform: translateY(-220px);
+    }
+    .button1:first-child{
+    left: 2px;
+    }
+    .button1:last-child{
+        right: 2px;
+    }
+    
+    .fa-angle-right{
+        left: 97.5%;
+    }
+
+
+    .button2{
+        top: 12.75%;
+        height: 20px;
+        width: 20px;
+        cursor: pointer;
+        position: absolute;
+        text-align: center;
+        line-height: 20px;
+        background-color: #d2761a82;
+        border-radius: 50% ;
+        transform: translateY(-480px);
+    }
+    .button2:first-child{
+    left: 2px;
+    }
+    .button2:last-child{
+        right: 2px;
+    }
+    
+    .fa-angle-right1{
+        left: 97.5%;
+    }
+
+
+     .button3{
+        top: 12.75%;
+        height: 20px;
+        width: 20px;
+        cursor: pointer;
+        position: absolute;
+        text-align: center;
+        line-height: 20px;
+        background-color: #d2761a82;
+        
+        border-radius: 50% ;
+        transform: translateY(-100px);
+    }
+    .button3:first-child{
+    left: 2px;
+    }
+    .button3:last-child{
+        right: 2px;
+    }
+    
+    .fa-angle-right1{
+        left: 97.5%;
+    }
+
+    .button4{
+        top: 12.75%;
+        height: 20px;
+        width: 20px;
+        cursor: pointer;
+        position: absolute;
+        text-align: center;
+        line-height: 20px;
+        background-color: #d2761a82;
+        
+        border-radius: 50% ;
+        transform: translateY(350px);
+    }
+    .button4:first-child{
+    left: 2px;
+    }
+    .button4:last-child{
+        right: 2px;
+    }
+    
+    .fa-angle-right1{
+        left: 97.5%;
+    }
+
+
+
+    .button5{
+        top: 12.75%;
+        height: 20px;
+        width: 20px;
+        cursor: pointer;
+        position: absolute;
+        text-align: center;
+        line-height: 20px;
+        background-color: #d2761a82;
+        
+        border-radius: 50% ;
+        transform: translateY(800px);
+    }
+    .button5:first-child{
+    left: 2px;
+    }
+    .button5:last-child{
+        right: 2px;
+    }
+    
+    .fa-angle-right1{
+        left: 97.5%;
+    }
+
+    .button6{
+        top: 12.75%;
+        height: 20px;
+        width: 20px;
+        cursor: pointer;
+        position: absolute;
+        text-align: center;
+        line-height: 20px;
+        background-color: #d2761a82;
+        
+        border-radius: 50% ;
+        transform: translateY(1240px);
+    }
+    .button6:first-child{
+    left: 2px;
+    }
+    .button6:last-child{
+        right: 2px;
+    }
+    
+    .fa-angle-right1{
+        left: 97.5%;
+    }
+
+    .button7{
+        top: 12.75%;
+        height: 20px;
+        width: 20px;
+        cursor: pointer;
+        position: absolute;
+        text-align: center;
+        line-height: 20px;
+        background-color: #d2761a82;
+        
+        border-radius: 50% ;
+        transform: translateY(1650px);
+    }
+    .button7:first-child{
+    left: 2px;
+    }
+    .button7:last-child{
+        right: 2px;
+    }
+    
+    .fa-angle-right1{
+        left: 97.5%;
+    }
+
+
+    .button8{
+        top: 12.75%;
+        height: 20px;
+        width: 20px;
+        cursor: pointer;
+        position: absolute;
+        text-align: center;
+        line-height: 20px;
+        background-color: #d2761a82;
+        
+        border-radius: 50% ;
+        transform: translateY(2100px);
+    }
+    .button8:first-child{
+    left: 2px;
+    }
+    .button8:last-child{
+        right: 2px;
+    }
+    
+    .fa-angle-right1{
+        left: 97.5%;
+    }
